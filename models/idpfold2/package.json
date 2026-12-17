@@ -1,0 +1,27 @@
+{
+  "name": "idpfold2-webgpu",
+  "version": "0.1.0",
+  "description": "Zero-dependency, pure-ESM WebGPU port of IDPFold2 (ESM-2 650M + flow-matching Ca ensemble sampler).",
+  "type": "module",
+  "license": "MIT",
+  "author": "Ramith Hettiarachchi",
+  "private": true,
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "LICENSE",
+    "NOTICE",
+    "MODEL_CARD.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "check:pure-esm": "node scripts/check-no-node-builtins.mjs",
+    "test": "npm run check:pure-esm && node --test test/node/*.test.mjs",
+    "test:browser": "flock /tmp/denovo-webgpu-gpu.lock node test/browser/run-chromium.mjs",
+    "serve": "node scripts/serve.mjs"
+  }
+}

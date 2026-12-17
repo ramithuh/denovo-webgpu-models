@@ -1,0 +1,224 @@
+{
+ "seed": 42,
+ "device": "cpu",
+ "torch": "2.11.0+cu130",
+ "upstream_commit": "be66d6ea280e140c87eeac61d6c7d4b33230c310",
+ "record_steps": [
+  0,
+  100,
+  199
+ ],
+ "cases": {
+  "abeta40": {
+   "fp32": {
+    "bin": {
+     "file": "abeta40.fp32.bin",
+     "bytes": 24837260,
+     "sha256": "195b3f4332773ed4cc9dde824d0e8a1d4d6cdf4476448d248806c22dcc203f71"
+    },
+    "pdb": {
+     "file": "abeta40.fp32.upstream.pdb",
+     "sha256": "49fbf17c35cb8b033403ce6481c5005cebedbe3d2061243c386509fb266b8b8e"
+    },
+    "length": 40,
+    "stats": {
+     "rg_angstrom": 17.172149726948412,
+     "ca_ca_mean": 3.798405548175391,
+     "ca_ca_std": 0.08298745165917497,
+     "ca_ca_min": 3.479962457203258,
+     "ca_ca_max": 3.939197849421978,
+     "n_bonds": 39
+    }
+   },
+   "int8": {
+    "bin": {
+     "file": "abeta40.int8.bin",
+     "bytes": 24837260,
+     "sha256": "858d3b45aa6ab6c9b384ac2bcda5079da3be0edcfbef91d811c9a83faea48167"
+    },
+    "pdb": {
+     "file": "abeta40.int8.upstream.pdb",
+     "sha256": "17058987f309a8462a7ed3030c27f8266d2c1c5f248918a8989d5ca52667e8b7"
+    },
+    "length": 40,
+    "stats": {
+     "rg_angstrom": 17.170330497711873,
+     "ca_ca_mean": 3.798708051947798,
+     "ca_ca_std": 0.08427889122550236,
+     "ca_ca_min": 3.4881037598777933,
+     "ca_ca_max": 3.951148259855171,
+     "n_bonds": 39
+    }
+   },
+   "int8_vs_fp32": {
+    "esm_plm_emb": [
+     {
+      "rel_rms": 0.008945665033781157,
+      "cosine_mean": 0.9999597555815448,
+      "cosine_min": 0.9999304761323756
+     }
+    ],
+    "forced_single_step_rel_rms": {
+     "step000": 0.0018067990004489401,
+     "step100": 0.007362370720250116,
+     "step199": 0.00614860812850235
+    },
+    "end_to_end_coors_pred_rel_rms": {
+     "step000": 0.0017846860830329333,
+     "step100": 0.019292973319890636,
+     "step199": 0.0608339048925995
+    },
+    "end_to_end_min_layer_top2_agreement": {
+     "step000": 0.9800000190734863,
+     "step100": 0.9599999785423279,
+     "step199": 0.9800000190734863
+    },
+    "final_rmsd_angstrom_unaligned": 0.04045506743004845
+   }
+  },
+  "homodimer": {
+   "fp32": {
+    "bin": {
+     "file": "homodimer.fp32.bin",
+     "bytes": 20573748,
+     "sha256": "b9c3ab0934fe95a017cb75790cae382e444bcf817f4f5ca91344f48e4730dc95"
+    },
+    "pdb": {
+     "file": "homodimer.fp32.upstream.pdb",
+     "sha256": "ce57b1810162ee4e98950ac4ff52a6bcf3ccbfec689d521372cd54b01453e064"
+    },
+    "length": 80,
+    "stats": {
+     "rg_angstrom": 12.634334089522419,
+     "ca_ca_mean": 3.8183124318666377,
+     "ca_ca_std": 0.05077285817707004,
+     "ca_ca_min": 3.717152371766047,
+     "ca_ca_max": 3.979844377459111,
+     "n_bonds": 78
+    }
+   },
+   "int8": {
+    "bin": {
+     "file": "homodimer.int8.bin",
+     "bytes": 20573748,
+     "sha256": "4d5b170ce5cc5fbdae0f8bf4fdd8b4a65f1aa4ba607748a55508603b75d317b8"
+    },
+    "pdb": {
+     "file": "homodimer.int8.upstream.pdb",
+     "sha256": "de028469683d7add0e21a25735d537360509096c7adb12966013b1e9646094d6"
+    },
+    "length": 80,
+    "stats": {
+     "rg_angstrom": 12.525855356963513,
+     "ca_ca_mean": 3.819779094461971,
+     "ca_ca_std": 0.05581555793495124,
+     "ca_ca_min": 3.6976583323695467,
+     "ca_ca_max": 3.994805849029662,
+     "n_bonds": 78
+    }
+   },
+   "int8_vs_fp32": {
+    "esm_plm_emb": [
+     {
+      "rel_rms": 0.008945665033781157,
+      "cosine_mean": 0.9999597555815448,
+      "cosine_min": 0.9999304761323756
+     },
+     {
+      "rel_rms": 0.008945665033781157,
+      "cosine_mean": 0.9999597555815448,
+      "cosine_min": 0.9999304761323756
+     }
+    ],
+    "forced_single_step_rel_rms": {
+     "step000": 0.0018418940963477195,
+     "step100": 0.008458035802878683,
+     "step199": 0.009275627008864591
+    },
+    "end_to_end_coors_pred_rel_rms": {
+     "step000": 0.001848252895531838,
+     "step100": 0.04626360460430176,
+     "step199": 0.1551513715546648
+    },
+    "end_to_end_min_layer_top2_agreement": {
+     "step000": 0.9777777791023254,
+     "step100": 0.9666666388511658,
+     "step199": 0.9555555582046509
+    },
+    "final_rmsd_angstrom_unaligned": 0.2522120906337042
+   }
+  },
+  "4mvl": {
+   "fp32": {
+    "bin": {
+     "file": "4mvl.fp32.bin",
+     "bytes": 54440884,
+     "sha256": "f3caa9e142aa15bfd74db82f4a6d03e2a2163b5cc0f8a4c0db5c259b5c059e80"
+    },
+    "pdb": {
+     "file": "4mvl.fp32.upstream.pdb",
+     "sha256": "20b560e37126266e6fa0135082c275bf08aae6d30f0a6e3dbf0b22d9bd648af0"
+    },
+    "length": 228,
+    "stats": {
+     "rg_angstrom": 16.553447847630718,
+     "ca_ca_mean": 3.8047942517693256,
+     "ca_ca_std": 0.05635570561488117,
+     "ca_ca_min": 3.6292951369947195,
+     "ca_ca_max": 4.057387951563009,
+     "n_bonds": 226
+    }
+   },
+   "int8": {
+    "bin": {
+     "file": "4mvl.int8.bin",
+     "bytes": 54440884,
+     "sha256": "31677287d04bab67804fe961b84644ddefe515ba61190f5621f661b94872c05b"
+    },
+    "pdb": {
+     "file": "4mvl.int8.upstream.pdb",
+     "sha256": "940aec397e53355ab0aedc6580c45d197a63d6bc7e0286acfc7e05dbd704a57f"
+    },
+    "length": 228,
+    "stats": {
+     "rg_angstrom": 16.54756149566077,
+     "ca_ca_mean": 3.8037993122815195,
+     "ca_ca_std": 0.05938241054896815,
+     "ca_ca_min": 3.61973369143059,
+     "ca_ca_max": 4.067239250231143,
+     "n_bonds": 226
+    }
+   },
+   "int8_vs_fp32": {
+    "esm_plm_emb": [
+     {
+      "rel_rms": 0.025355013195397808,
+      "cosine_mean": 0.9996737521470466,
+      "cosine_min": 0.9993062446143829
+     },
+     {
+      "rel_rms": 0.008945665033781157,
+      "cosine_mean": 0.9999597555815448,
+      "cosine_min": 0.9999304761323756
+     }
+    ],
+    "forced_single_step_rel_rms": {
+     "step000": 0.0033035412910654865,
+     "step100": 0.00839728975607164,
+     "step199": 0.00840267327363982
+    },
+    "end_to_end_coors_pred_rel_rms": {
+     "step000": 0.0022394555577649523,
+     "step100": 0.028366010741123507,
+     "step199": 0.10966673305133268
+    },
+    "end_to_end_min_layer_top2_agreement": {
+     "step000": 0.9747899174690247,
+     "step100": 0.9579831957817078,
+     "step199": 0.9411764740943909
+    },
+    "final_rmsd_angstrom_unaligned": 0.12633854861919014
+   }
+  }
+ }
+}

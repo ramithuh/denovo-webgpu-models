@@ -1,0 +1,14 @@
+# Exported weights (regenerate with scripts/export_idpfold2.py)
+/weights/
+
+# PyTorch oracle fixtures (regenerate with scripts/dump_fixtures.py).
+# Only the small *.meta.json index and the upstream PDB texts are tracked.
+test/fixtures/*.bin
+test/fixtures/*.json
+!test/fixtures/*.meta.json
+
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+logs/
