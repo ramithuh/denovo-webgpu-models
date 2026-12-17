@@ -1,0 +1,29 @@
+{
+  "name": "aimnet2-webgpu",
+  "version": "0.1.0",
+  "description": "Zero-dependency pure-ESM WebGPU + JS port of the AIMNet2 (wB97M-D3) neural network potential: energies, analytic forces, charges, ensemble uncertainty and geometry optimization in the browser.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./cpu": "./src/cpu.js",
+    "./webgpu": "./src/webgpu.js",
+    "./d3": "./src/d3.js",
+    "./io": "./src/io.js",
+    "./loader": "./src/loader.js",
+    "./optimize": "./src/optimize.js",
+    "./constants": "./src/constants.js",
+    "./shaders": "./src/shaders/index.js"
+  },
+  "files": ["src", "scripts", "LICENSE", "NOTICE", "README.md"],
+  "sideEffects": false,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test test/io.test.mjs test/cpu.test.mjs test/optimize.test.mjs test/webgpu.test.mjs",
+    "test:cpu": "node --test test/io.test.mjs test/cpu.test.mjs test/optimize.test.mjs",
+    "test:gpu": "node --test test/webgpu.test.mjs",
+    "sync-shaders": "node scripts/sync_shaders.mjs"
+  },
+  "keywords": ["aimnet2", "webgpu", "wgsl", "neural-network-potential", "chemistry", "dft-d3"]
+}

@@ -1,0 +1,11 @@
+# Exported model weights are fetched/exported locally and never committed.
+weights/
+*.bin
+*.safetensors
+*.pt
+.cache/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
