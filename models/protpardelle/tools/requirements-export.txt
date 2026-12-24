@@ -1,9 +1,9 @@
 absl-py==2.5.1
 attrs==26.1.0
-biopython==1.85
+biopython==1.87
 dm-tree==0.1.9
 einops==0.8.1
-filelock==4.2.12
+filelock==4.3.0
 fsspec==2026.9.0
 ihm==2.13
 jaxtyping==0.3.3
@@ -21,7 +21,7 @@ pyyaml==6.0.3
 safetensors==0.7.0
 setuptools==84.2.1
 sympy==1.14.0
-torch==2.10.0
+torch==2.13.0
 tqdm==4.67.1
 typing-extensions==4.16.0
 tzdata==2026.6
